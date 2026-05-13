@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperMarket</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+  <style>
+    input{
+        height: 30px;
+        width: 200px;
+        text-align: center;
+        font-size: 18px;
+    }
+
+    #loginBox {
+        text-align: center;
+    }
+    
+    select {
+         height: 30px;
+        width: 207px;
+        text-align: center;
+        font-size: 18px;
+    }
+
+    textarea {
+         font-size: 18px;
+        text-align: center;
+       
+    }
+    #submit {
+        font-size: 18px;
+        height: 30px;
+        background-color: rgb(238, 29, 175);
+        color: white;
+        text-transform: capitalize;
+        width: 207px;
+        transition:  transform 0.3s ease-in-out                                                                                                                                                                ;
+    }
+
+    #submit:hover{
+        transform: scale(1.1);
+    }
+
+  </style>
+<body>
+    <div id="container">
+        <div id="header">
+            <img src="images/logo.png" id="headerlogo" alt="">
+            <!-- <span id="headerheading">SuperMarket | Shopping Made Easy</span> -->
+        </div>
+        <div id="nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html" target="_blank">Services</a></li>
+                <li><a href="">Product &#9662;</a>
+                    <ul>
+                        <li><a href="">Product Item 1</a></li>
+                        <li><a href="">Product Item 2</a></li>
+                        <li><a href="">Product Item 3</a></li>
+                        <li><a href="">Product Item 4</a></li>
+                        <li><a href="">Product Item 5</a></li>
+                    </ul>
+                </li>
+                <li><a href="gallery.html" target="_blank">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="">SignIn</a></li>
+                <li><a href=""><img src="images/cartlogo.png" id="cartlogo" alt=""></a></li>
+            </ul>
+        </div>
+        <div id="section" >
+            <div id="loginBox">
+                  <div id="sectionheading">
+                    <center>Login Form</center>
+                  </div>
+                 <form action="index.html" onsubmit="return getData()">
+                    <input type="text" id="username" placeholder="Enter Username" >
+                    <br> 
+                    <input type="email" id="email" placeholder="Enter Email" >
+                    <br>
+                    <input type="password" id="number" placeholder="Enter Password" >
+                    <br>
+                    <input type="text" id="number" placeholder="Enter Mobile Number" >
+                    <br>
+                    <select  id="gender">
+                    <option  value=""> Select Gender</option>
+                    <option  value="male">Male</option>
+                    <option  value="female">Female</option>
+                    <option  value="transgender">Transgender</option>
+                    </select>
+                    <br>
+                    <textarea type="text" id="address" placeholder="Enter Address" rows="4" cols="20" ></textarea>
+                    <br>
+                    <button type="submit" id="submit">Login</button>
+                 </form>
+            </div>
+        </div>
+        <div id="footer">
+            <center>&copy; All Rights Reserved | Designed By Mahak Kaushal 2025 &trade;</center>
+        </div>
+    </div>
+</body>
+</html>
